@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.o
+*.so
+*.ptx
+*.npz
+*.npy
+*.bin
+*.mkv
+*.mp4
+*.wav
+.DS_Store
